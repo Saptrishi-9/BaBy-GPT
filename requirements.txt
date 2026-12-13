@@ -1,0 +1,6 @@
+# On Windows with an NVIDIA GPU, install the CUDA build of torch first, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+# then: pip install -r requirements.txt
+torch
+tiktoken
+streamlit

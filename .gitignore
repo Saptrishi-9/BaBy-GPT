@@ -1,0 +1,22 @@
+# Model checkpoints (too large for GitHub)
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
